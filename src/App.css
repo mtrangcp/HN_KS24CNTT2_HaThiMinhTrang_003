@@ -191,5 +191,5 @@ button:hover {
 }
 
 .activeBtn {
-  background-color: #ccc;
+  background-color: #ccc !important;
 }
