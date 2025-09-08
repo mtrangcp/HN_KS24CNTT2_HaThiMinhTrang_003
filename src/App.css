@@ -1,0 +1,176 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+.header {
+  background-color: rgb(61, 61, 255);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+
+  border-radius: 10px;
+  padding: 20px 0;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.header img {
+  width: 25px;
+  height: 25px;
+}
+
+.main {
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+  margin-top: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.main .line-1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.main .line-1 img {
+  width: 20px;
+  height: 20px;
+}
+
+.main .line-2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+
+.line-2 .input-name {
+  padding: 7px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  width: 40%;
+}
+
+.line-2 .input-price {
+  padding: 7px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  width: 25%;
+}
+
+.line-2 .checkbox {
+  padding: 4px;
+  border: 1px solid gray;
+  border-radius: 8px;
+  width: 25%;
+
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+}
+
+.line-2 button {
+  padding: 5px 8px;
+  border: none;
+  color: white;
+  background-color: blue;
+  border-radius: 8px;
+}
+
+.line-2 button:hover {
+  cursor: pointer;
+  opacity: 0.7;
+}
+
+.table {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.table .title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.table .title img {
+  width: 25px;
+  height: 25px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: auto;
+}
+
+th,
+td {
+  padding: 10px;
+  border: 1px solid #ccc;
+  text-align: left;
+  white-space: nowrap;
+}
+
+tr .td-price {
+  color: green;
+  font-weight: 600;
+}
+
+td .available {
+  background-color: rgb(84, 255, 84);
+  color: white;
+  border-radius: 20px;
+  padding: 4px 8px;
+}
+td .outOfStock {
+  background-color: rgb(255, 84, 84);
+  color: white;
+  border-radius: 20px;
+  padding: 4px 8px;
+}
+
+td .edit {
+  border: 1px solid blue;
+  color: blue;
+  padding: 6px;
+  border-radius: 10px;
+  background-color: white;
+}
+
+tr .action {
+  display: flex;
+  gap: 6px;
+}
+td .del {
+  border: 1px solid rgb(255, 0, 0);
+  color: rgb(255, 0, 0);
+  padding: 6px;
+  border-radius: 10px;
+  background-color: white;
+}
+
+button:hover {
+  cursor: pointer;
+  opacity: 0.6;
+}
+
+.table .total {
+  margin-top: 20px;
+  text-align: end;
+}
