@@ -35,7 +35,7 @@ export default function TodoList() {
   const [newAvailable, setNewAvailable] = useState<boolean>(true);
 
   const [page, setPage] = useState<number>(1);
-  const pageSize = 5;
+  const pageSize = 3;
   const totalPages = Math.ceil(products.length / pageSize);
 
   const pageData = useMemo(() => {
@@ -176,7 +176,7 @@ export default function TodoList() {
             <button
               key={p}
               onClick={() => setPage(p)}
-              className={p === page ? "active" : ""}
+              className={p === page ? "activeBtn" : ""}
             >
               {p}
             </button>
